@@ -1,6 +1,6 @@
 {
  "_doc": "Aktuális keretek. A git-történet ennek a fájlnak a diffje = átigazolás-napló.",
- "taken_at": "2026-11-24T17:23:55Z",
+ "taken_at": "2026-11-28T15:20:41Z",
  "rosters": {
   "Krisztian": {
    "GKP": [
@@ -35,9 +35,9 @@
    "DEF": [
     "Van Hecke (TOT) · pick 71",
     "Konsa (ARS) · pick 74",
+    "O'Nien (SUN) · waiver",
     "Justin (LEE) · waiver",
-    "Bogle (LEE) · waiver",
-    "Mitchell (CRY) · waiver"
+    "Bogle (LEE) · waiver"
    ],
    "MID": [
     "B.Fernandes (MUN) · pick 2",
@@ -67,8 +67,8 @@
    "MID": [
     "Saka (ARS) · pick 3",
     "Szoboszlai (LIV) · pick 10",
+    "Gibbs-White (NFO) · pick 16",
     "Madueke (ARS) · waiver",
-    "Schade (BRE) · waiver",
     "Kroupi.Jr (BOU) · waiver"
    ],
    "FWD": [
