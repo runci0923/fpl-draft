@@ -1,6 +1,6 @@
 {
  "_doc": "Aktuális keretek. A git-történet ennek a fájlnak a diffje = átigazolás-napló.",
- "taken_at": "2026-11-29T15:22:52Z",
+ "taken_at": "2026-11-30T18:53:56Z",
  "rosters": {
   "Krisztian": {
    "GKP": [
@@ -73,8 +73,8 @@
    ],
    "FWD": [
     "Calvert-Lewin (LEE) · pick 15",
-    "Brobbey (SUN) · pick 34",
-    "Evanilson (BOU) · pick 39"
+    "Evanilson (BOU) · pick 39",
+    "Emegha (CHE) · waiver"
    ]
   },
   "David": {

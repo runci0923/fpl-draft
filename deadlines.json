@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T15:22:48Z",
+ "fetched_at": "2026-11-30T18:53:51Z",
  "current": 12,
  "next": 13,
  "lock_after_minutes": 30,
@@ -121,7 +121,7 @@
    "lock_at": "2026-11-27T19:00:00Z",
    "waivers": "2026-11-26T18:30:00Z",
    "trades": "2026-11-25T18:30:00Z",
-   "finished": false,
+   "finished": true,
    "avg_score": null
   },
   {
