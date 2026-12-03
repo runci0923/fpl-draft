@@ -36,8 +36,8 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 35,Bogarde,Lamare,Bogarde,AVL,MID,317
 36,Maatsen,Ian,Maatsen,AVL,DEF,475
 37,Lindelöf,Victor,Lindelöf,AVL,DEF,489
-38,A.García,Andrés,García,AVL,DEF,599
-39,Nedeljkovic,Kosta,Nedeljkovic,AVL,DEF,608
+38,A.García,Andrés,García,AVL,DEF,601
+39,Nedeljkovic,Kosta,Nedeljkovic,AVL,DEF,610
 40,Rogers,Morgan,Rogers,CHE,MID,16
 41,Buendía,Emiliano,Buendía Stati,AVL,MID,85
 42,Guessand,Evann,Guessand,CRY,MID,186
@@ -56,15 +56,15 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 55,Watkins,Ollie,Watkins,AVL,FWD,11
 56,Abraham,Tammy,Abraham,AVL,FWD,199
 57,Petrović,Đorđe,Petrović,BOU,GKP,431
-58,Forster,Fraser,Forster,BOU,GKP,609
-59,Dennis,Will,Dennis,BOU,GKP,610
+58,Forster,Fraser,Forster,BOU,GKP,611
+59,Dennis,Will,Dennis,BOU,GKP,612
 60,Hill,James,Hill,BOU,DEF,142
 61,Truffert,Adrien,Truffert,BOU,DEF,117
 62,Diakité,Bafodé,Diakité,BOU,DEF,313
 63,Milosavljević,Veljko,Milosavljevic,BOU,DEF,331
 64,Smith,Adam,Smith,BOU,DEF,473
 65,J.Araujo,Julián,Araujo Zúñiga,BOU,DEF,529
-66,Soler,Julio,Soler Barreto,BOU,DEF,600
+66,Soler,Julio,Soler Barreto,BOU,DEF,602
 67,Rayan,Rayan Vitor,Simplício Rocha,BOU,MID,48
 68,Tavernier,Marcus,Tavernier,BOU,MID,71
 69,Scott,Alex,Scott,BOU,MID,73
@@ -109,7 +109,7 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 108,Wilson,Callum,Wilson,BRE,FWD,215
 109,Verbruggen,Bart,Verbruggen,BHA,GKP,430
 110,Rushworth,Carl,Rushworth,COV,GKP,532
-111,Steele,Jason,Steele,BHA,GKP,611
+111,Steele,Jason,Steele,BHA,GKP,613
 112,Van Hecke,Jan Paul,van Hecke,TOT,DEF,241
 113,F.Kadıoğlu,Ferdi,Kadıoğlu,BHA,DEF,447
 114,Boscagli,Olivier,Boscagli,BHA,DEF,482
@@ -169,18 +169,18 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 168,Marc Guiu,Marc,Guiu Paz,CHE,FWD,337
 169,Mheuka,Shumaira,Mheuka,CHE,FWD,525
 170,Emegha,Emmanuel,Emegha,CHE,FWD,365
-171,Dovin,Oliver,Dovin,COV,GKP,612
+171,Dovin,Oliver,Dovin,COV,GKP,614
 172,Wilson,Ben,Wilson,COV,GKP,535
-173,Thomas,Bobby,Thomas,COV,DEF,613
-174,Kitching,Liam,Kitching,COV,DEF,614
-175,van Ewijk,Milan,van Ewijk,COV,DEF,615
-176,Dasilva,Jay,Dasilva,COV,DEF,616
-177,Kesler-Hayden,Kaine,Kesler-Hayden,COV,DEF,617
-178,Bidwell,Jake,Bidwell,COV,DEF,618
-179,Latibeaudiere,Joel,Latibeaudiere,COV,DEF,619
-180,Woolfenden,Luke,Woolfenden,COV,DEF,620
-181,Brau,Miguel,Brau,COV,DEF,621
-182,Amenda,Aurèle,Amenda,COV,DEF,622
+173,Thomas,Bobby,Thomas,COV,DEF,615
+174,Kitching,Liam,Kitching,COV,DEF,616
+175,van Ewijk,Milan,van Ewijk,COV,DEF,617
+176,Dasilva,Jay,Dasilva,COV,DEF,618
+177,Kesler-Hayden,Kaine,Kesler-Hayden,COV,DEF,619
+178,Bidwell,Jake,Bidwell,COV,DEF,620
+179,Latibeaudiere,Joel,Latibeaudiere,COV,DEF,621
+180,Woolfenden,Luke,Woolfenden,COV,DEF,622
+181,Brau,Miguel,Brau,COV,DEF,623
+182,Amenda,Aurèle,Amenda,COV,DEF,624
 183,Rudoni,Jack,Rudoni,COV,MID,366
 184,Grimes,Matt,Grimes,COV,MID,367
 185,Sakamoto,Tatsuhiro,Sakamoto,COV,MID,368
@@ -233,7 +233,7 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 232,O'Brien,Jake,O'Brien,EVE,DEF,257
 233,Mykolenko,Vitalii,Mykolenko,EVE,DEF,458
 234,Patterson,Nathan,Patterson,EVE,DEF,492
-235,Aznou,Adam,Aznou,EVE,DEF,623
+235,Aznou,Adam,Aznou,EVE,DEF,625
 236,Dewsbury-Hall,Kiernan,Dewsbury-Hall,EVE,MID,36
 237,Ndiaye,Iliman,Ndiaye,MCI,MID,75
 238,Grealish,Jack,Grealish,EVE,MID,43
@@ -249,15 +249,15 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 248,Beto,Norberto Bercique,Gomes Betuncal,EVE,FWD,146
 249,Barry,Thierno,Barry,EVE,FWD,151
 250,Leno,Bernd,Leno,FUL,GKP,436
-251,Lecomte,Benjamin,Lecomte,FUL,GKP,624
-252,McNally,Alfie,McNally,FUL,GKP,625
+251,Lecomte,Benjamin,Lecomte,FUL,GKP,626
+252,McNally,Alfie,McNally,FUL,GKP,627
 253,Andersen,Joachim,Andersen,FUL,DEF,255
 254,Robinson,Antonee,Robinson,FUL,DEF,470
 255,J.Cuenca,Jorge,Cuenca Barreno,FUL,DEF,484
 256,Tete,Kenny,Tete,FUL,DEF,463
 257,Bassey,Calvin,Bassey,FUL,DEF,453
 258,Castagne,Timothy,Castagne,FUL,DEF,472
-259,Diop,Issa,Diop,IPS,DEF,593
+259,Diop,Issa,Diop,IPS,DEF,595
 260,Wilson,Harry,Wilson,LEE,MID,34
 261,Iwobi,Alex,Iwobi,FUL,MID,148
 262,Smith Rowe,Emile,Smith Rowe,FUL,MID,163
@@ -271,19 +271,19 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 270,Reed,Harrison,Reed,FUL,MID,499
 271,Muniz,Rodrigo,Muniz Carvalho,FUL,FWD,193
 272,Kusi-Asare,Jonah,Kusi-Asare,FUL,FWD,510
-273,Phillips,Dillon,Phillips,HUL,GKP,626
+273,Phillips,Dillon,Phillips,HUL,GKP,628
 274,Butland,Jack,Butland,HUL,GKP,542
-275,Cartwright,Harvey,Cartwright,HUL,GKP,627
-276,Lo-Tutala,Thimothée,Lo-Tutala,HUL,GKP,628
-277,Egan,John,Egan,HUL,DEF,629
-278,Hughes,Charlie,Hughes,HUL,DEF,632
-279,Ajayi,Semi,Ajayi,HUL,DEF,633
-280,Coyle,Lewie,Coyle,HUL,DEF,634
-281,Drameh,Cody,Drameh,HUL,DEF,635
-282,Giles,Ryan,Giles,HUL,DEF,636
-283,Jacob,Matty,Jacob,HUL,DEF,637
-284,McCarthy,Cathal,McCarthy,HUL,DEF,638
-285,McNair,Paddy,McNair,HUL,DEF,639
+275,Cartwright,Harvey,Cartwright,HUL,GKP,629
+276,Lo-Tutala,Thimothée,Lo-Tutala,HUL,GKP,630
+277,Egan,John,Egan,HUL,DEF,631
+278,Hughes,Charlie,Hughes,HUL,DEF,634
+279,Ajayi,Semi,Ajayi,HUL,DEF,635
+280,Coyle,Lewie,Coyle,HUL,DEF,636
+281,Drameh,Cody,Drameh,HUL,DEF,637
+282,Giles,Ryan,Giles,HUL,DEF,638
+283,Jacob,Matty,Jacob,HUL,DEF,639
+284,McCarthy,Cathal,McCarthy,HUL,DEF,640
+285,McNair,Paddy,McNair,HUL,DEF,641
 286,Belloumi,Mohamed,Belloumi,HUL,MID,377
 287,Millar,Liam,Millar,HUL,MID,378
 288,Dowell,Kieran,Dowell,HUL,MID,543
@@ -299,14 +299,14 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 298,Destan,Enis,Destan,HUL,FWD,549
 299,Burstow,Mason,Burstow,HUL,FWD,550
 300,Walton,Christian,Walton,IPS,GKP,551
-301,Palmer,Alex,Palmer,IPS,GKP,640
-302,Button,David,Button,IPS,GKP,641
-303,Kipré,Cédric,Kipré,IPS,DEF,642
-304,O'Shea,Dara,O'Shea,IPS,DEF,643
-305,Davis,Leif,Davis,IPS,DEF,644
-306,Greaves,Jacob,Greaves,IPS,DEF,645
-307,Johnson,Ben,Johnson,IPS,DEF,646
-308,Furlong,Darnell,Furlong,IPS,DEF,647
+301,Palmer,Alex,Palmer,IPS,GKP,642
+302,Button,David,Button,IPS,GKP,643
+303,Kipré,Cédric,Kipré,IPS,DEF,644
+304,O'Shea,Dara,O'Shea,IPS,DEF,645
+305,Davis,Leif,Davis,IPS,DEF,646
+306,Greaves,Jacob,Greaves,IPS,DEF,647
+307,Johnson,Ben,Johnson,IPS,DEF,648
+308,Furlong,Darnell,Furlong,IPS,DEF,649
 309,Núñez,Marcelino,Núñez,IPS,MID,382
 310,Matusiwa,Azor,Matusiwa,IPS,MID,383
 311,Burns,Wes,Burns,IPS,MID,384
@@ -350,20 +350,20 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 349,Mateo Joseph,Mateo,Joseph Fernández-Regatillo,LEE,FWD,555
 350,A.Becker,Alisson,Becker,LIV,GKP,152
 351,Mamardashvili,Giorgi,Mamardashvili,LIV,GKP,324
-352,Woodman,Freddie,Woodman,LIV,GKP,598
-353,Pecsi,Armin,Pecsi,LIV,GKP,648
-354,Jaros,Vitezslav,Jaros,LIV,GKP,649
-355,Davies,Harvey,Davies,LIV,GKP,650
+352,Woodman,Freddie,Woodman,LIV,GKP,600
+353,Pecsi,Armin,Pecsi,LIV,GKP,650
+354,Jaros,Vitezslav,Jaros,LIV,GKP,651
+355,Davies,Harvey,Davies,LIV,GKP,652
 356,Virgil,Virgil,van Dijk,LIV,DEF,33
 357,Frimpong,Jeremie,Frimpong,LIV,DEF,175
 358,Kerkez,Milos,Kerkez,LIV,DEF,157
 359,Gomez,Joe,Gomez,LIV,DEF,326
 360,Bradley,Conor,Bradley,LIV,DEF,315
-361,Lucky,Wellity,Lucky,LIV,DEF,651
+361,Lucky,Wellity,Lucky,LIV,DEF,653
 362,Jacquet,Jeremy,Jacquet,LIV,DEF,393
-363,Leoni,Giovanni,Leoni,LIV,DEF,652
+363,Leoni,Giovanni,Leoni,LIV,DEF,654
 364,Tsimikas,Kostas,Tsimikas,LIV,DEF,394
-365,Ramsay,Calvin,Ramsay,LIV,DEF,653
+365,Ramsay,Calvin,Ramsay,LIV,DEF,655
 366,Wirtz,Florian,Wirtz,LIV,MID,19
 367,Gakpo,Cody,Gakpo,LIV,MID,27
 368,Szoboszlai,Dominik,Szoboszlai,LIV,MID,24
@@ -412,7 +412,7 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 411,Haaland,Erling,Haaland,MCI,FWD,1
 412,Lammens,Senne,Lammens,MUN,GKP,263
 413,Bayindir,Altay,Bayındır,MUN,GKP,502
-414,Heaton,Tom,Heaton,MUN,GKP,654
+414,Heaton,Tom,Heaton,MUN,GKP,656
 415,Dorgu,Patrick,Dorgu,MUN,MID,86
 416,De Ligt,Matthijs,de Ligt,MUN,DEF,314
 417,Dalot,Diogo,Dalot Teixeira,MUN,DEF,262
@@ -422,8 +422,8 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 421,Heaven,Ayden,Heaven,MUN,DEF,481
 422,Mazraoui,Noussair,Mazraoui,MUN,DEF,476
 423,Shaw,Luke,Shaw,MUN,DEF,450
-424,Amass,Harry,Amass,MUN,DEF,657
-425,Fredricson,Tyler,Fredricson,MUN,DEF,604
+424,Amass,Harry,Amass,MUN,DEF,659
+425,Fredricson,Tyler,Fredricson,MUN,DEF,606
 426,B.Fernandes,Bruno,Borges Fernandes,MUN,MID,2
 427,Mbeumo,Bryan,Mbeumo,MUN,MID,12
 428,Cunha,Matheus,Santos Carneiro da Cunha,MUN,MID,13
@@ -449,7 +449,7 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 448,Burn,Dan,Burn,NEW,DEF,273
 449,Hall,Lewis,Hall,NEW,DEF,280
 450,Livramento,Tino,Livramento,NEW,DEF,301
-451,A.Murphy,Alex,Murphy,NEW,DEF,603
+451,A.Murphy,Alex,Murphy,NEW,DEF,605
 452,Bruno G.,Bruno,Guimarães Rodriguez Moura,ARS,MID,26
 453,Barnes,Harvey,Barnes,NEW,MID,84
 454,Elanga,Anthony,Elanga,NEW,MID,103
@@ -474,10 +474,10 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 473,Aina,Ola,Aina,NFO,DEF,469
 474,Jair Cunha,Jair,Paula da Cunha Filho,NFO,DEF,501
 475,Savona,Nicolò,Savona,NFO,DEF,485
-476,O.Richards,Omar,Richards,NFO,DEF,658
-477,Abbott,Zach,Abbott,NFO,DEF,601
+476,O.Richards,Omar,Richards,NFO,DEF,660
+477,Abbott,Zach,Abbott,NFO,DEF,603
 478,Netz,Luca,Netz,NFO,DEF,504
-479,Bindon,Tyler,Bindon,NFO,DEF,659
+479,Bindon,Tyler,Bindon,NFO,DEF,661
 480,Gibbs-White,Morgan,Gibbs-White,NFO,MID,9
 481,Anderson,Elliot,Anderson,MCI,MID,32
 482,Hudson-Odoi,Callum,Hudson-Odoi,NFO,MID,92
@@ -493,9 +493,9 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 492,Awoniyi,Taiwo,Awoniyi,COV,FWD,188
 493,Kalimuendo,Arnaud,Kalimuendo,NFO,FWD,211
 494,Vicario,Guglielmo,Vicario,TOT,GKP,461
-495,Austin,Brandon,Austin,TOT,GKP,661
+495,Austin,Brandon,Austin,TOT,GKP,663
 496,Kinsky,Antonín,Kinský,TOT,GKP,494
-497,Dubravka,Martin,Dubravka,TOT,GKP,589
+497,Dubravka,Martin,Dubravka,TOT,GKP,591
 498,Senesi,Marcos,Senesi Barón,TOT,DEF,60
 499,Pedro Porro,Pedro,Porro Sauceda,TOT,DEF,136
 500,Romero,Cristian,Romero,TOT,DEF,275
@@ -506,10 +506,10 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 505,Spence,Djed,Spence,TOT,DEF,464
 506,Udogie,Destiny,Udogie,TOT,DEF,490
 507,Phillips,Ashley,Phillips,TOT,DEF,567
-508,Davies,Ben,Davies,TOT,DEF,597
-509,Byfield,Jun'ai,Byfield,TOT,DEF,605
-510,Rowswell,James,Rowswell,TOT,DEF,606
-511,Souza,João Victor,de Souza Menezes,TOT,DEF,602
+508,Davies,Ben,Davies,TOT,DEF,599
+509,Byfield,Jun'ai,Byfield,TOT,DEF,607
+510,Rowswell,James,Rowswell,TOT,DEF,608
+511,Souza,João Victor,de Souza Menezes,TOT,DEF,604
 512,Kudus,Mohammed,Kudus,TOT,MID,44
 513,Xavi,Xavi,Simons,TOT,MID,94
 514,Tel,Mathys,Tel,TOT,MID,95
@@ -528,7 +528,7 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 527,Richarlison,Richarlison,de Andrade,TOT,FWD,78
 528,Scarlett,Dane,Scarlett,TOT,FWD,518
 529,Roefs,Robin,Roefs,SUN,GKP,248
-530,Patterson,Anthony,Patterson,SUN,GKP,662
+530,Patterson,Anthony,Patterson,SUN,GKP,664
 531,Ellborg,Melker,Ellborg,SUN,GKP,498
 532,Ballard,Daniel,Ballard,SUN,DEF,259
 533,Mukiele,Nordi,Mukiele,SUN,DEF,119
@@ -536,9 +536,9 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 535,Alderete,Omar,Alderete,SUN,DEF,254
 536,Reinildo,Reinildo,Mandava,SUN,DEF,466
 537,Seelt,Jenson,Seelt,SUN,DEF,519
-538,Hjelde,Leo Fuhr,Hjelde,SUN,DEF,675
-539,O'Nien,Luke,O'Nien,SUN,DEF,596
-540,Masuaku,Arthur,Masuaku,SUN,DEF,607
+538,Hjelde,Leo Fuhr,Hjelde,SUN,DEF,677
+539,O'Nien,Luke,O'Nien,SUN,DEF,598
+540,Masuaku,Arthur,Masuaku,SUN,DEF,609
 541,Meunier,Thomas,Meunier,SUN,DEF,568
 542,E.Le Fée,Enzo,Le Fée,SUN,MID,67
 543,Diarra,Habib,Diarra,SUN,MID,173
@@ -557,8 +557,8 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 556,M.Sangaré,Mamadou,Sangaré,BRE,MID,228
 557,Penders,Mike,Penders,CHE,GKP,565
 558,Anselmino,Aaron,Anselmino,CHE,DEF,564
-559,Matthews,Remi,Matthews,CRY,GKP,656
-560,Targett,Matt,Targett,HUL,DEF,655
+559,Matthews,Remi,Matthews,CRY,GKP,658
+560,Targett,Matt,Targett,HUL,DEF,657
 561,Morita,Hidemasa,Morita,HUL,MID,405
 562,Van Oevelen,Kayne,van Oevelen,IPS,GKP,562
 563,Maeda,Daizen,Maeda,IPS,MID,227
@@ -583,14 +583,14 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 582,Madjo,Brian,Madjo,AVL,FWD,236
 583,Chavarria,Pep,Chavarría,CHE,DEF,413
 584,Hamer,Gustavo,Hamer,COV,MID,235
-585,Herrington,Lucas,Herrington,HUL,DEF,667
-586,Mendy,Nobel,Mendy,HUL,DEF,663
+585,Herrington,Lucas,Herrington,HUL,DEF,669
+586,Mendy,Nobel,Mendy,HUL,DEF,665
 587,Rulli,Gerónimo,Rulli,MCI,GKP,417
 588,Khalaili,Anan,Khalaili,CRY,DEF,421
 589,Gourna-Douath,Lucas,Gourna-Douath,HUL,MID,418
 590,Benda,Steven,Benda,NFO,GKP,570
 591,Enciso,Julio,Enciso,IPS,MID,239
-592,Ouattara,Abdoul,Ouattara,IPS,DEF,665
+592,Ouattara,Abdoul,Ouattara,IPS,DEF,667
 593,David,Promise,David,BHA,FWD,116
 594,Gozo,Zavier,Gozo,CRY,MID,420
 595,Dedić,Amar,Dedic,NEW,DEF,571
@@ -600,15 +600,15 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 599,Elvedi,Nico,Elvedi,LEE,DEF,572
 600,Osman,Ibrahim,Osman,BHA,MID,424
 601,Humphreys,Cameron,Humphreys,IPS,MID,579
-602,Lienou,Jayden,Lienou,LEE,DEF,666
+602,Lienou,Jayden,Lienou,LEE,DEF,668
 603,Cresswell,Alfie,Cresswell,LEE,MID,577
 604,Williams-Barnett,Luca,Williams-Barnett,TOT,MID,576
-605,Rowe,Triston,Rowe,AVL,DEF,668
+605,Rowe,Triston,Rowe,AVL,DEF,670
 606,Lynch,Luka,Lynch,AVL,MID,580
 607,Jebbison,Daniel,Jebbison,BOU,FWD,426
 608,Yalcouyé,Malick,Yalcouyé,BHA,MID,578
-609,Shahar,Leo,Shahar,NEW,DEF,664
-610,De Fougerolles,Luc,De Fougerolles,FUL,DEF,671
+609,Shahar,Leo,Shahar,NEW,DEF,666
+610,De Fougerolles,Luc,De Fougerolles,FUL,DEF,673
 611,Wan-Bissaka,Aaron,Wan-Bissaka,AVL,DEF,582
 612,Methalie,Dayann,Méthalie,SUN,DEF,581
 613,Hadjam,Jaouen,Hadjam,BHA,DEF,584
@@ -620,12 +620,12 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 619,Palacios,Exequiel,Palacios,IPS,MID,285
 620,Diouf,El Hadji Malick,Diouf,BRE,DEF,586
 621,McAidoo,Ryan,McAidoo,MCI,MID,587
-622,Braithwaite,Kaden,Braithwaite,MCI,DEF,669
-623,Bentley,Dan,Bentley,COV,GKP,672
+622,Braithwaite,Kaden,Braithwaite,MCI,DEF,671
+623,Bentley,Dan,Bentley,COV,GKP,674
 624,Cozier-Duberry,Amario,Cozier-Duberry,BHA,MID,272
 625,Zepa,Macaulay,Zepa,FUL,MID,435
-626,Cairns,Alex,Cairns,LEE,GKP,670
-627,Zetterer,Michael,Zetterer,LEE,GKP,673
+626,Cairns,Alex,Cairns,LEE,GKP,672
+627,Zetterer,Michael,Zetterer,LEE,GKP,675
 628,Barcola,Bradley,Barcola,LIV,MID,8
 629,Allan,Allan,Andrade Elias,MCI,MID,65
 630,Harwood-Bellis,Taylor,Harwood-Bellis,AVL,DEF,437
@@ -641,7 +641,7 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 640,Affengruber,David,Affengruber,FUL,DEF,425
 641,Ansah,Ilyas,Ansah,HUL,FWD,243
 642,Vaz,Robinio,Vaz,HUL,FWD,242
-643,Norton-Cuffy,Brooke,Norton-Cuffy,HUL,DEF,660
+643,Norton-Cuffy,Brooke,Norton-Cuffy,HUL,DEF,662
 644,Thomas,Sorba,Thomas,HUL,MID,121
 645,Mouzakitis,Christos,Mouzakitis,HUL,MID,240
 646,Flemming,Zian,Flemming,IPS,FWD,120
@@ -654,23 +654,25 @@ element_id,web_name,first_name,second_name,club,pos,official_draft_rank
 653,Samba,Floyd,Samba,MCI,MID,438
 654,Graham,Braiden,Graham,EVE,MID,439
 655,Gboho,Yann,Gboho,COV,MID,126
-656,Mfuni,Stephen,Mfuni,COV,DEF,674
+656,Mfuni,Stephen,Mfuni,COV,DEF,676
 657,Nunes,Gustavo,Nunes Fernandes Gomes,BRE,MID,440
 658,Ibrahim,Younes,Ibrahim,BHA,MID,441
 659,Miley,Mason,Miley,NEW,MID,442
-660,Fredrick,Benjamin,Fredrick,BRE,DEF,631
-661,Balcombe,Ellery,Balcombe,BRE,GKP,630
+660,Fredrick,Benjamin,Fredrick,BRE,DEF,633
+661,Balcombe,Ellery,Balcombe,BRE,GKP,632
 662,Nicoll-Jazuli,Mahdi,Nicoll-Jazuli,CHE,MID,443
-663,Wright,James,Wright,AVL,GKP,595
-664,Pivas,Miodrag,Pivas,NEW,DEF,594
+663,Wright,James,Wright,AVL,GKP,597
+664,Pivas,Miodrag,Pivas,NEW,DEF,596
 665,Salia,Vakhtang,Salia,NEW,FWD,446
 666,Mills,Michael,Mills,NEW,MID,445
 667,Thompson,Kyran,Thompson,NEW,MID,444
 668,Tutierov,Tymur,Tutierov,SUN,MID,237
-669,Sharman-Lowe,Teddy,Sharman-Lowe,CHE,GKP,590
-670,Subuloye,Olutayo,Subuloye,CHE,DEF,591
-671,Gunter,Luca,Gunter,TOT,GKP,592
+669,Sharman-Lowe,Teddy,Sharman-Lowe,CHE,GKP,592
+670,Subuloye,Olutayo,Subuloye,CHE,DEF,593
+671,Gunter,Luca,Gunter,TOT,GKP,594
 672,Cissé,Modou Kéba,Cissé,AVL,DEF,432
 673,Kaiser,Dino,Kaiser,FUL,GKP,588
 674,Browne,Alan,Browne,SUN,MID,427
 675,Proctor,Tom,Proctor,SUN,MID,414
+676,G. Pickford,George,Pickford,EVE,GKP,590
+677,Jones,Jenson,Jones,SUN,DEF,589
