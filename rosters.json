@@ -1,6 +1,6 @@
 {
  "_doc": "Aktuális keretek. A git-történet ennek a fájlnak a diffje = átigazolás-napló.",
- "taken_at": "2026-12-03T06:50:29Z",
+ "taken_at": "2026-12-04T14:36:56Z",
  "rosters": {
   "Krisztian": {
    "GKP": [
@@ -36,8 +36,8 @@
     "Van Hecke (TOT) · pick 71",
     "Konsa (ARS) · pick 74",
     "O'Nien (SUN) · waiver",
-    "Justin (LEE) · waiver",
-    "Bogle (LEE) · waiver"
+    "Bogle (LEE) · waiver",
+    "Hall (NEW) · waiver"
    ],
    "MID": [
     "B.Fernandes (MUN) · pick 2",
@@ -48,7 +48,7 @@
    ],
    "FWD": [
     "Strand Larsen (CRY) · pick 81",
-    "Solanke (TOT) · waiver",
+    "Muniz (FUL) · waiver",
     "Delap (NFO) · waiver"
    ]
   },
