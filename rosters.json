@@ -1,6 +1,6 @@
 {
  "_doc": "Aktuális keretek. A git-történet ennek a fájlnak a diffje = átigazolás-napló.",
- "taken_at": "2026-12-04T14:36:56Z",
+ "taken_at": "2026-12-05T15:27:01Z",
  "rosters": {
   "Krisztian": {
    "GKP": [
@@ -55,7 +55,7 @@
   "Attila": {
    "GKP": [
     "Donnarumma (MCI) · pick 63",
-    "Pope (NEW) · waiver"
+    "Petrović (BOU) · waiver"
    ],
    "DEF": [
     "Calafiori (ARS) · pick 33",
@@ -68,8 +68,8 @@
     "Saka (ARS) · pick 3",
     "Szoboszlai (LIV) · pick 10",
     "Gibbs-White (NFO) · pick 16",
-    "Madueke (ARS) · waiver",
-    "Kroupi.Jr (BOU) · waiver"
+    "Rayan (BOU) · pick 48",
+    "Madueke (ARS) · waiver"
    ],
    "FWD": [
     "Calvert-Lewin (LEE) · pick 15",
