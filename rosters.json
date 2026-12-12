@@ -1,6 +1,6 @@
 {
  "_doc": "Aktuális keretek. A git-történet ennek a fájlnak a diffje = átigazolás-napló.",
- "taken_at": "2026-12-07T18:57:16Z",
+ "taken_at": "2026-12-12T21:54:59Z",
  "rosters": {
   "Krisztian": {
    "GKP": [
@@ -19,7 +19,7 @@
     "Dewsbury-Hall (EVE) · pick 24",
     "Bruno G. (ARS) · pick 25",
     "Neto (CHE) · pick 73",
-    "Barcola (LIV) · waiver"
+    "Estêvão (CHE) · waiver"
    ],
    "FWD": [
     "Haaland (MCI) · pick 1",
@@ -68,13 +68,13 @@
     "Saka (ARS) · pick 3",
     "Szoboszlai (LIV) · pick 10",
     "Gibbs-White (NFO) · pick 16",
-    "Rayan (BOU) · pick 48",
-    "Madueke (ARS) · waiver"
+    "Madueke (ARS) · waiver",
+    "Rudoni (COV) · waiver"
    ],
    "FWD": [
     "Calvert-Lewin (LEE) · pick 15",
-    "Evanilson (BOU) · pick 39",
-    "Emegha (CHE) · waiver"
+    "Brobbey (SUN) · pick 34",
+    "Evanilson (BOU) · pick 39"
    ]
   },
   "David": {
