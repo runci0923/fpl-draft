@@ -1,6 +1,6 @@
 {
  "_doc": "Aktuális keretek. A git-történet ennek a fájlnak a diffje = átigazolás-napló.",
- "taken_at": "2026-12-16T02:08:30Z",
+ "taken_at": "2026-12-19T11:46:45Z",
  "rosters": {
   "Krisztian": {
    "GKP": [
@@ -23,7 +23,7 @@
    ],
    "FWD": [
     "Haaland (MCI) · pick 1",
-    "Gonzalo (FUL) · waiver",
+    "Welbeck (CHE) · waiver",
     "Barry (EVE) · waiver"
    ]
   },
@@ -73,7 +73,7 @@
    ],
    "FWD": [
     "Calvert-Lewin (LEE) · pick 15",
-    "Brobbey (SUN) · pick 34",
+    "Mateta (CRY) · pick 26",
     "Evanilson (BOU) · pick 39"
    ]
   },
@@ -124,27 +124,27 @@
    "FWD": [
     "Thiago (BRE) · pick 8",
     "Havertz (ARS) · pick 20",
-    "Wissa (NEW) · pick 29"
+    "Solanke (TOT) · waiver"
    ]
   },
   "Norbert": {
    "GKP": [
-    "Martinez (CHE) · pick 87",
-    "Tzolakis (HUL) · waiver"
+    "Kelleher (BRE) · pick 86",
+    "Martinez (CHE) · pick 87"
    ],
    "DEF": [
     "Guéhi (MCI) · pick 31",
-    "James (CHE) · pick 43",
     "Kerkez (LIV) · pick 55",
-    "Mykolenko (EVE) · waiver",
-    "De Cuyper (BHA) · waiver"
+    "Thiaw (NEW) · waiver",
+    "De Cuyper (BHA) · waiver",
+    "Chavarria (CHE) · waiver"
    ],
    "MID": [
     "Ødegaard (ARS) · pick 30",
     "McGinn (AVL) · waiver",
     "Lewis-Potter (BRE) · waiver",
-    "Cherki (MCI) · waiver",
-    "Ayari (BHA) · waiver"
+    "Ayari (BHA) · waiver",
+    "O.Dango (BRE) · waiver"
    ],
    "FWD": [
     "Isak (LIV) · pick 6",
