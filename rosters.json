@@ -1,6 +1,6 @@
 {
  "_doc": "Aktuális keretek. A git-történet ennek a fájlnak a diffje = átigazolás-napló.",
- "taken_at": "2026-12-22T13:47:39Z",
+ "taken_at": "2026-12-26T12:45:38Z",
  "rosters": {
   "Krisztian": {
    "GKP": [
@@ -42,9 +42,9 @@
    "MID": [
     "B.Fernandes (MUN) · pick 2",
     "Wirtz (LIV) · pick 11",
-    "Cunha (MUN) · pick 23",
     "Tavernier (BOU) · pick 59",
-    "Barnes (NEW) · pick 79"
+    "Barnes (NEW) · pick 79",
+    "Alysson (AVL) · waiver"
    ],
    "FWD": [
     "Strand Larsen (CRY) · pick 81",
